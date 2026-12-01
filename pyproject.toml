@@ -86,7 +86,7 @@ dependencies = [
     "snowflake==1.13.2",
     "snowflake-connector-python==4.7.5",
     "wheel==0.48.0",
-    "xlsxwriter==3.2.9",
+    "xlsxwriter==3.3.4",
     "xnat==0.8.1",
 ]
 
